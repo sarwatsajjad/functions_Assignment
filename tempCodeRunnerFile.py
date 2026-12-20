@@ -1,0 +1,1 @@
+result = list(map(lambda a: a* 2, nums))
