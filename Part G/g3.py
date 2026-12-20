@@ -8,16 +8,12 @@ def check_password(p):
     has_capital = False
 
     for char in p:
-
         if char.isdigit():
             has_digit = True
-
         if char.isupper():
             has_capital = True
-
     if not has_digit:
         return "Weak: add a number"
-
     if not has_capital:
         return "Weak: add a capital letter"
     else:
